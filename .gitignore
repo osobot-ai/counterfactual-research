@@ -1,0 +1,6 @@
+data/
+results/
+run.log
+__pycache__/
+*.pyc
+results.tsv
